@@ -46,3 +46,14 @@ print(l)
 # random num from start to stop
 i=np.random.randint(1,10,size=5)
 print(i)
+
+# Properties
+
+a=np.array([10,20,30,90,70,70])
+print(a.shape) # num of rows and cols
+print(a.size) # num of elements
+print(a.ndim) 
+print(a.dtype)
+
+# reshape array
+print(a.reshape((3,2)))
