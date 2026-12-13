@@ -57,3 +57,6 @@ print(a.dtype)
 
 # reshape array
 print(a.reshape((3,2)))
+
+#transpose
+print(a2.T)
