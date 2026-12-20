@@ -1,15 +1,16 @@
-class Parent:
-    def __init__(self,name,age):
+class Emp:
+    def __init__(self,name,sal):
         self.name=name
-        self.age=age
+        self.sal=sal
 
-class Student(Parent):
-    def __init__(self,name,age,marks):
-        super().__init__(name,age)
-        self.marks=marks
+class Manager(Emp):
+    def __init__(self,name,sal,dep):
+        super().__init__(name,sal)
+        self.dep=dep
+
     def dis(self):
-        print(self.name,self.age)
+        print(self.name,self.dep)
 
-p=Parent("anna",10)
-s=Student("anna",10,200)
-s.dis()
+m=Manager("anna",100,"IT")
+m.dis()
+        
